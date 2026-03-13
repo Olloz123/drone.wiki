@@ -25,3 +25,9 @@ FR11: The remote shall allow 6axis control of the drone.
 FR12: The drone shall have a landing mode
 
 FR13: The drone shall have a takeoff mode
+
+FR14: The esp32 shall communicate with the other esp32
+
+FR15: The controller esp32 shall send input packages to the drone esp32
+
+FR16: The drone esp32 shall perform actions based on the recieved packages
