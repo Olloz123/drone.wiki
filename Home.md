@@ -6,3 +6,4 @@ In the future these features is looking to be added:
 * Lidar sensor
 * Camera
 * Self-navigation
+* UI and control from PC
