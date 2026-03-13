@@ -9,7 +9,9 @@ On this page schematics for the drone and controller can be found as well as a p
 * 2x ESP32-DEV modules [(link)](https://www.amazon.se/dp/B0D8VN3J77?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 
 ## Drone
-<img width="1190" height="845" alt="SCH_Schematic1_1-P1_2026-03-13" src="https://github.com/user-attachments/assets/1facbf41-be97-4085-8d77-ae3b150c0c8a" />
+<img width="1190" height="845" alt="SCH_Schematic1_1-P1_2026-03-13 (1)" src="https://github.com/user-attachments/assets/0b384355-77cf-40fc-8849-07b2beda1565" />
 
 ## Controller
+
+
 
